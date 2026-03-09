@@ -18,7 +18,7 @@ This is a solo-built, production-deployed system handling real-time data for act
 - **Framework:** `discord.py` (slash commands via `app_commands`)
 - **Async I/O:** `aiohttp` for concurrent, non-blocking API calls
 - **Data Processing:** `pandas`, `numpy`
-- **Visualisation:** `matplotlib` (line charts, bar charts, stacked distribution graphs)
+- **Visualization:** `matplotlib` (line charts, bar charts, stacked distribution graphs)
 - **Spreadsheet Generation:** `openpyxl`, `xlsxwriter` (in-memory XLSX export)
 - **Environment Management:** `python-dotenv`
 - **External APIs:** Torn City REST API (v1 & v2), TornStats API
