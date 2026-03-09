@@ -1,4 +1,4 @@
-# Game Analytics & Admin Bot — Project Summary
+# Game Analytics & Admin Bot
 
 > ⚠️ **Content Notice:** This project was built for a browser-based online game with mature themes. The bot handles in-game mechanics that reference **violence** (faction warfare, attacks, combat stats), **drug use** (in-game items such as Xanax, alcohol, cannabis, and other narcotics used as game mechanics), and **sexual content** (the game contains adult themes as part of its world). All references within this codebase are strictly in the context of game data processing and automation — no real-world harmful content is generated or promoted.
 
